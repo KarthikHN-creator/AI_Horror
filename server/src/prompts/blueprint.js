@@ -1,0 +1,3 @@
+export function buildBlueprintPrompt({ scenario, difficulty, calmMode, trueSourceType, theoryCount }) {
+  return `Create a fair, entirely fictional psychological horror investigation. Scenario: ${scenario}\nDifficulty: ${difficulty}. Calm intensity: ${calmMode ? 'mild' : 'standard'}. Exactly ${theoryCount} theories. The server has selected the true source type: ${trueSourceType}. Use only invented characters and organisations. Never include graphic harm, real tragedies, real religions, or real named groups. Return JSON matching the supplied schema with publicCase, secret, and 8-12 evidence plans. Never state the true source outright in evidence.`;
+}
